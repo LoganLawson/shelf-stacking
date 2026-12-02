@@ -1,0 +1,35 @@
+{
+  "_units": "All dimensions in millimetres. x runs along the shed length from the door wall (x=0) to the back wall; y runs across the width.",
+  "shed": {
+    "length_mm": 7000,
+    "width_mm": 3000,
+    "height_mm": 2500,
+    "door_on": "short wall at x=0 (assumed, unconfirmed)"
+  },
+  "box": {
+    "width_mm": 169,
+    "depth_mm": 250,
+    "height_mm": 381,
+    "orientation": "upright like a book: 169 spine faces the aisle, 250 deep, 381 tall"
+  },
+  "shelving": {
+    "upright_height_mm": 2400,
+    "depth_mm": 292,
+    "primary_shelf_width_mm": 1000,
+    "other_shelf_widths_mm": [600, 800, 1200],
+    "post_width_mm": 30,
+    "beam_depth_mm": 40,
+    "bottom_shelf_mm": 75,
+    "lift_clearance_mm": 40,
+    "box_side_clearance_mm": 20,
+    "back_to_back_gap_mm": 50,
+    "brace_every_n_bays": 2
+  },
+  "rules": {
+    "min_aisle_mm": 800,
+    "preferred_aisle_mm": 900,
+    "wall_gap_mm": 20,
+    "door_clear_mm": 700,
+    "ceiling_clear_mm": 50
+  }
+}

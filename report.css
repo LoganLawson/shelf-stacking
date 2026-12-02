@@ -1,0 +1,62 @@
+/* VOICE work: a quantity surveyor's layout sheet
+   IDEA a drawing-office plan sheet: true-scale plans, kraft boxes on steel shelving
+   PICTURE each layout drawn to scale, every box shown in top view
+   COLOUR white ground, ink, kraft brown boxes, steel slate shelving, red door
+   TYPE Source Serif 4 display + Inter
+   LAYOUT finding headline, compare table, grid of plan cards; stacks to one column on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e8ecef);--mute:light-dark(#5b6670,#9aa7b1);--rule:light-dark(#d9e0e5,#2a3843);--panel:light-dark(#e3ecf0,#18262e);--kraft:light-dark(#c08a4e,#c99558);--kraftEdge:light-dark(#8a5d2c,#e2b47c);--steel:light-dark(#2e6f8e,#6fb0cf);--runfill:light-dark(#dce9f0,#1e3a4a);--zone:light-dark(#f4f0e6,#1c2a22);--red:#e3120b}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{border-top:6px solid var(--red);padding-bottom:8px}
+.kicker{margin:0 0 8px;color:var(--mute);font-size:14px}
+h1{font:600 clamp(32px,4.4vw,50px)/1.08 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0 0 14px;max-width:22ch}
+h2{font:600 26px/1.2 "Source Serif 4",Georgia,serif;margin:0 0 14px}
+h3{font-size:17px;margin:0}
+.lede{max-width:70ch;margin:0;color:var(--mute)}
+code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--rule)}
+td+td,th+th{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cmp th{font-weight:600;color:var(--mute);font-size:14px}
+.cmp tbody tr:first-child td{font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0 6px;font-size:14px;color:var(--mute)}
+.legend span{display:flex;align-items:center;gap:6px}
+.k{display:inline-block;width:16px;height:12px;border:1px solid var(--rule)}
+.k.box{background:var(--kraft)}.k.run{background:var(--runfill);border-color:var(--steel)}.k.zone{background:var(--zone)}.k.door{background:var(--red);height:4px;border:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,540px),1fr));gap:20px;margin-top:14px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:16px}
+.card header{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.tag{font-size:13px;background:var(--red);color:#fff;padding:2px 8px;border-radius:99px}
+.big{margin:6px 0 10px;font-size:15px;color:var(--mute)}
+.big b{font:600 34px/1 "Source Serif 4",Georgia,serif;color:var(--ink);margin-right:4px}
+.big span{display:block;margin-top:4px}
+.plan svg,.elev svg{width:100%;height:auto;display:block}
+.card p{margin:10px 0;font-size:15px}
+.order{font-size:14px}
+.order td{padding:5px 0}
+.floor{fill:var(--bg)}
+.zone{fill:var(--zone)}
+.wall{fill:none;stroke:var(--ink);stroke-width:40}
+.wallln{stroke:var(--ink);stroke-width:20}
+.ceil{stroke:var(--mute);stroke-width:12;stroke-dasharray:60 40}
+.door{stroke:var(--red);stroke-width:60}
+.run{fill:var(--runfill);stroke:var(--steel);stroke-width:10}
+.post,.beam{fill:var(--steel)}
+.box{fill:var(--kraft);stroke:var(--kraftEdge);stroke-width:6}
+.dim{font:500 150px Inter,sans-serif;fill:var(--mute);text-anchor:middle}
+.lbl{font:600 150px Inter,sans-serif;fill:var(--ink);text-anchor:middle}
+.elev .lbl{font-size:95px;text-anchor:start}
+.elev text[text-anchor=end]{text-anchor:end}
+.alt{background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:start}
+.elev{max-width:520px}
+ul{padding-left:20px;margin:0}
+li{margin-bottom:8px}
+footer p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}

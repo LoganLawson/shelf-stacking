@@ -1,0 +1,131 @@
+{
+  "levels_per_bay": 5,
+  "shelf_heights_mm": [
+    75,
+    536,
+    997,
+    1458,
+    1919
+  ],
+  "boxes_per_shelf": {
+    "1000": 5,
+    "600": 3,
+    "800": 4,
+    "1200": 6
+  },
+  "layouts": [
+    {
+      "key": "max",
+      "name": "Three runs to the door, mixed widths",
+      "boxes": 660,
+      "bays": 28,
+      "run_count": 4,
+      "order": {
+        "upright_frames": 32,
+        "shelves": {
+          "1000": 120,
+          "600": 20
+        },
+        "cross_brace_sets": 16
+      },
+      "equipment_m2": 0.4,
+      "narrowest_aisle_mm": 871
+    },
+    {
+      "key": "three",
+      "name": "Three runs, full length",
+      "boxes": 600,
+      "bays": 24,
+      "run_count": 4,
+      "order": {
+        "upright_frames": 28,
+        "shelves": {
+          "1000": 120
+        },
+        "cross_brace_sets": 12
+      },
+      "equipment_m2": 2.3,
+      "narrowest_aisle_mm": 871
+    },
+    {
+      "key": "three-short",
+      "name": "Three runs, short island",
+      "boxes": 500,
+      "bays": 20,
+      "run_count": 4,
+      "order": {
+        "upright_frames": 24,
+        "shelves": {
+          "1000": 100
+        },
+        "cross_brace_sets": 10
+      },
+      "equipment_m2": 3.6,
+      "narrowest_aisle_mm": 871
+    },
+    {
+      "key": "wall-island",
+      "name": "Wall run, island, open strip",
+      "boxes": 450,
+      "bays": 18,
+      "run_count": 3,
+      "order": {
+        "upright_frames": 21,
+        "shelves": {
+          "1000": 90
+        },
+        "cross_brace_sets": 9
+      },
+      "equipment_m2": 4.4,
+      "narrowest_aisle_mm": 800
+    },
+    {
+      "key": "rows",
+      "name": "Cross rows, side aisle",
+      "boxes": 450,
+      "bays": 18,
+      "run_count": 9,
+      "order": {
+        "upright_frames": 27,
+        "shelves": {
+          "1000": 90
+        },
+        "cross_brace_sets": 9
+      },
+      "equipment_m2": 2.9,
+      "narrowest_aisle_mm": 800
+    },
+    {
+      "key": "walls",
+      "name": "Two wall runs, open middle",
+      "boxes": 300,
+      "bays": 12,
+      "run_count": 2,
+      "order": {
+        "upright_frames": 14,
+        "shelves": {
+          "1000": 60
+        },
+        "cross_brace_sets": 6
+      },
+      "equipment_m2": 7.1,
+      "narrowest_aisle_mm": 800
+    },
+    {
+      "key": "u",
+      "name": "U-shape",
+      "boxes": 300,
+      "bays": 12,
+      "run_count": 3,
+      "order": {
+        "upright_frames": 15,
+        "shelves": {
+          "1000": 60
+        },
+        "cross_brace_sets": 7
+      },
+      "equipment_m2": 7.9,
+      "narrowest_aisle_mm": 800
+    }
+  ]
+}
